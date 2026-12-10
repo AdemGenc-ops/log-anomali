@@ -1,0 +1,6 @@
+pandas
+sqlalchemy
+psycopg[binary]
+scikit-learn
+python-dotenv
+streamlit

@@ -1,0 +1,34 @@
+services:
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_PASSWORD: vtys123
+      POSTGRES_DB: loganomali
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data                         # veriler kalıcı
+      - ./sql:/sql:ro                                           # SQL dosyaları
+      - ./sql/init.sql:/docker-entrypoint-initdb.d/init.sql:ro  # ilk açılışta otomatik kurulum
+      - ./data/HDFS_v1/preprocessed:/data:ro                    # CSV dosyaları
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h localhost -U postgres -d loganomali"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 20m
+
+  app:
+    build: .
+    environment:
+      DB_URL: postgresql+psycopg://postgres:vtys123@db:5432/loganomali
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./models:/app/models
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  pgdata:
