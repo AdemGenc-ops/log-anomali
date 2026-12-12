@@ -3,6 +3,9 @@
 Veritabanı ve Makine Öğrenmesi Entegrasyonu — Veritabanı ve Yönetimi dersi dönem projesi
   Hazırlayan: Adem Genç
 
+**Demo videosu:** https://www.youtube.com/watch?v=sVbuyCzy4rI
+**Medium yazısı:** https://medium.com/@240411014/11-milyon-log-sat%C4%B1r%C4%B1nda-anomali-av%C4%B1-postgresql-ile-makine-%C3%B6%C4%9Frenmesini-%C3%A7al%C4%B1%C5%9Ft%C4%B1rmak-6ca7309bcbc6
+
 Hadoop Dağıtık Dosya Sistemi (HDFS) loglarını PostgreSQL veritabanında saklayan, model için gereken özellikleri **SQL ile** üreten, makine öğrenmesi modelleriyle anomali tespiti yapan ve sonuçları **tekrar veritabanına** yazan uçtan uca bir sistem.
 
 ## Sistemin çalışma akışı
