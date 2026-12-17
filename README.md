@@ -60,6 +60,13 @@ https://zenodo.org/records/8196385/files/HDFS_v1.zip?download=1
    ```
    docker compose up -d app
    ```
+   
+6. (İsteğe bağlı) Veritabanını tarayıcıdan incelemek için pgAdmin'i başlatın ve **http://localhost:5050** adresini açın:
+7. docker compose up -d pgadmin
+
+- Giriş: `admin@loganomali.com` / `vtys123`
+- Sunucu ekleyin: Host `db`, Port `5432`, Kullanıcı `postgres`, Şifre `vtys123`
+
 
 ## Yerel geliştirme (Docker olmadan Python)
 

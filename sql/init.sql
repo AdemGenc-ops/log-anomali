@@ -1,4 +1,4 @@
--- Veritabanı ilk kez oluşturulurken her biri sırayla çalışır (docker-compose)
+-- Veritabanı ilk kez oluşturulurken her biri sırayla çalışır
 \echo '1/6 Tablolar oluşturuluyor...'
 \i /sql/schema.sql
 \echo '2/6 Şablonlar ve bloklar yükleniyor...'

@@ -46,10 +46,10 @@ os.makedirs("models", exist_ok=True)
 for ad, model in modeller.items():
     baslangic = time.perf_counter()
     if ad == "RandomForest":
-        model.fit(X_train, y_train)                         # etiketlerle öğrenir
+        model.fit(X_train, y_train)                         # etiketlerle öğrenir random forest
         tahmin = model.predict(X_test)
     else:
-        model.fit(X_train)                                  # etiket görmeden öğrenir
+        model.fit(X_train)                                  # etiket görmeden öğrenir ısolation forest
         tahmin = (model.predict(X_test) == -1).astype(int)  # -1 = anomali
     sure = time.perf_counter() - baslangic
 

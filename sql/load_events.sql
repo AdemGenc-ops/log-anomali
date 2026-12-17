@@ -1,4 +1,4 @@
---  Ara tablo: dosyayı olduğu gibi alır.
+-- Ara tablo: dosyayı olduğu gibi alır.
 CREATE TABLE raw_traces (
     block_id      VARCHAR(30),
     label         TEXT,
